@@ -176,6 +176,9 @@ pub enum Swap {
     GoonFiV2 {
         is_bid: bool,
     },
+    FloorAmm {
+        is_buy: bool,
+    },
     /// For AMMs that are not integrated into Jupiter yet and so have no variant in this enum.
     ///
     /// `data` should hold the minimal decision bits for a swap — an operation tag, a direction
